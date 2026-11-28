@@ -43,7 +43,7 @@ Twenty public repositories, each with tests, screenshots and a written case stud
 
 ## Selected work
 
-<a href="https://github.com/Victor-Wambua/case-studies/blob/main/studies/sir-victor-cafe.md"><img src="assets/sir-victor-cafe-3.svg" width="100%" alt="Sir Victor Cafe: software for the cybercafe I am opening in 2027. Customer PCs stay locked until a session starts, every payment is recorded, and I run the café from my phone, with signed updates and remote desktop. C# and .NET 10, 203 tests."></a>
+<a href="https://github.com/Victor-Wambua/case-studies/blob/main/studies/sir-victor-cafe.md"><img src="assets/sir-victor-cafe-3.svg" width="100%" alt="Sir Victor Cafe: software for a cybercafe. Customer PCs stay locked until a session starts, every payment is recorded, and the owner runs the café from a phone, with signed updates and remote desktop. C# and .NET 10, 203 tests."></a>
 
 **Sir Victor Cafe**, my biggest build so far: **[try the demo](https://victor-wambua.github.io/victor-portfolio/demos/sir-victor-cafe.html)** (made-up data, runs in the browser) · **[case study](https://github.com/Victor-Wambua/case-studies/blob/main/studies/sir-victor-cafe.md)**
 
