@@ -4,23 +4,23 @@
 
 ## Open-source builds
 
-Twenty public repositories, each with tests, screenshots and a written case study. They run on made-up data and simulated payments, and each README says what has not been verified. Six of them first:
+Twenty-one public repositories, each with tests, screenshots and a written case study or design notes. They run on made-up data and simulated payments, and each README says what has not been verified. Six of them first:
 
 <p>
+<a href="https://github.com/Victor-Wambua/mpesa-gateway"><img src="assets/open-mpesa-gateway.svg" width="49%" alt="M-Pesa Gateway: an M-Pesa STK Push gateway that treats every callback as untrusted, with a live inspector. 142 tests."></a>
 <a href="https://github.com/Victor-Wambua/daraja-php"><img src="assets/open-daraja-php.svg" width="49%" alt="daraja-php: an M-Pesa Daraja client with a mock server. 279 tests."></a>
+</p>
+<p>
 <a href="https://github.com/Victor-Wambua/chama-ledger"><img src="assets/open-chama-ledger.svg" width="49%" alt="Chama Ledger: books for chamas, with a double-entry ledger. 173 tests."></a>
-</p>
-<p>
 <a href="https://github.com/Victor-Wambua/mpesa-ledger"><img src="assets/open-mpesa-ledger.svg" width="49%" alt="mpesa-ledger: a private, local-first M-Pesa SMS ledger. 235 tests."></a>
-<a href="https://github.com/Victor-Wambua/clinic-queue"><img src="assets/open-clinic-queue.svg" width="49%" alt="ClinicQueue: queue and appointments for small clinics. 254 tests."></a>
 </p>
 <p>
+<a href="https://github.com/Victor-Wambua/clinic-queue"><img src="assets/open-clinic-queue.svg" width="49%" alt="ClinicQueue: queue and appointments for small clinics. 254 tests."></a>
 <a href="https://github.com/Victor-Wambua/authkit"><img src="assets/open-authkit.svg" width="49%" alt="Authkit: a self-hostable auth service with rotating refresh tokens. 264 tests."></a>
-<a href="https://github.com/Victor-Wambua/msingi-ui"><img src="assets/open-msingi-ui.svg" width="49%" alt="Msingi UI: 15 accessible web components with live docs. 328 tests."></a>
 </p>
 
 <details>
-<summary><b>The other fourteen</b></summary>
+<summary><b>The other fifteen</b></summary>
 
 | Build | What it does | Look |
 |---|---|---|
@@ -34,6 +34,7 @@ Twenty public repositories, each with tests, screenshots and a written case stud
 | [**fundi-finder**](https://github.com/Victor-Wambua/fundi-finder) | Marketplace for local artisans, where a review needs a code from a real job. | [Case study](https://github.com/Victor-Wambua/fundi-finder/blob/main/docs/CASE-STUDY.md) |
 | [**mama-mboga**](https://github.com/Victor-Wambua/mama-mboga) | Greengrocer ordering, with a parser for pasted WhatsApp orders and a credit ledger. | [Case study](https://github.com/Victor-Wambua/mama-mboga/blob/main/docs/CASE-STUDY.md) |
 | [**jibu**](https://github.com/Victor-Wambua/jibu) | English and Swahili FAQ engine that answers only from approved content. | [Case study](https://github.com/Victor-Wambua/jibu/blob/main/docs/CASE-STUDY.md) |
+| [**msingi-ui**](https://github.com/Victor-Wambua/msingi-ui) | 15 accessible web components with design tokens and an axe-tested suite. | [Live docs](https://victor-wambua.github.io/msingi-ui/) · [Case study](https://github.com/Victor-Wambua/msingi-ui/blob/main/docs/CASE-STUDY.md) |
 | [**algorithm-atlas**](https://github.com/Victor-Wambua/algorithm-atlas) | Step-through visual atlas of 14 algorithms, working offline. | [Live demo](https://victor-wambua.github.io/algorithm-atlas/) · [Case study](https://github.com/Victor-Wambua/algorithm-atlas/blob/main/docs/CASE-STUDY.md) |
 | [**dockerfile-doctor**](https://github.com/Victor-Wambua/dockerfile-doctor) | Dockerfile and compose linter with 62 rules, SARIF output and a GitHub Action. | [Playground](https://victor-wambua.github.io/dockerfile-doctor/) · [Case study](https://github.com/Victor-Wambua/dockerfile-doctor/blob/main/docs/CASE-STUDY.md) |
 | [**devbox-bootstrap**](https://github.com/Victor-Wambua/devbox-bootstrap) | Idempotent macOS dev-machine setup with plan, apply and doctor commands. | [Docs](https://victor-wambua.github.io/devbox-bootstrap/) · [Case study](https://github.com/Victor-Wambua/devbox-bootstrap/blob/main/docs/CASE-STUDY.md) |
